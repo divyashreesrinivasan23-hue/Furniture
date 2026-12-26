@@ -1,0 +1,121 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #fffaf3;
+}
+/*Header*/
+.shop-page header{
+    display: flex ;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #3b1c0b;
+    color: white;
+    text-align: left;
+    padding: 20px 35px;
+}
+.shop-page header h1{
+    margin-bottom: 5px;
+    margin: 0;
+}
+.shop-page header p{
+    margin: 0;
+}
+ nav{
+    margin-top: 0;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 30px;
+}
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 0;
+    font-size: 17px;
+}
+/*Banner*/
+.shop-page .banner{
+    width: 100%;
+    height: 400px;
+    background-image: url("Shop Image.jpeg");
+    background-size:cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+/*Heading*/
+h2{
+    text-align: center;
+    color: #4b2818;
+    margin: 35px 0;
+    font-size: 30px;
+}
+/*Cards*/
+.furniture-cards{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 25px;
+    padding: 25px 50px;
+}
+.card{
+    background-color: white;
+    text-align: center;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 10px #cccccc;
+    padding-bottom: 20px;
+}
+.card-image{
+    width: 100%;
+    height: 230px;
+    background-image: url("Shop Image1.jpeg");
+    background-size: 300% 200%;
+    background-repeat: no-repeat;
+}
+.sofa{
+    background-position: 0% 0%;
+}
+.bed{
+    background-position: 50% 0%;
+}
+.dining{
+    background-position: 100% 0%;
+}
+.chair{
+    background-position: 0% 100%;
+}
+.wardrobe{
+    background-position: 50% 100%;
+}
+.tv{
+    background-position: 100% 100%;
+}
+.cards h3{
+    color: #4b2818;
+    margin: 15px;
+}
+.card p{
+    color: #8b4513;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+.card a{
+    display: inline-block;
+    background-color:#4b2818 ;
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+/*Footer*/
+footer{
+    background-color: #4b2818;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}

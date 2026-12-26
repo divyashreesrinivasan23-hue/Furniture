@@ -1,0 +1,106 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-color: #fff5e8;
+}
+/*Header*/
+header{
+    background-color: #4b1f08;
+    color: white;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+header h1{
+    font-size: 25px;
+}
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 17px;
+}
+/*Banner*/
+.contact-banner{
+    background-color: #e9c9a5;
+    text-align: center;
+    padding: 55px 20px;
+}
+.contact-banner h2{
+    color: #4b1f08;
+    font-size: 45px;
+}
+.contact-banner p{
+    font-size:20px ;
+    margin-top: 10px;
+}
+/*Contact Section*/
+.contact-container{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 50px;
+    gap: 40px;
+}
+.contact-info{
+    width: 40%;
+}
+.contact-info h2{
+    color: #4b1f08;
+    margin-bottom: 25px;
+}
+.contact-info h3{
+    color: #4b1f08;
+    margin-top: 20px;
+}
+.contact-info p{
+    margin-top: 5px;
+    font-size: 17px;
+}
+/*Form*/
+.contact-form{
+    background-color: #f4dfc8;
+    padding:30px;
+    width: 50%;
+    border-radius: 12px;
+}
+.contact-form h2{
+    color: #4b1f08;
+    text-align: center;
+    margin-bottom: 20px;
+}
+.contact-form input,
+.contact-form textarea{
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 15px;
+    border: 1px solid #b98a65;
+    border-radius: 7px;
+    font-size: 16px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.contact-form button{
+    width: 100%;
+    padding: 14px;
+    background-color: #4b1f08;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 17px;
+    cursor: pointer;
+}
+/*Footer*/
+footer{
+    background-color: #4b1f08;
+    color: white;
+    text-align: center;
+    padding: 22px;
+}
+footer p{
+    margin-top: 8px;
+}
